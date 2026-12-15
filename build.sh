@@ -6,7 +6,7 @@ set -euo pipefail
 # Define tool versions
 DART_SASS_VERSION=1.108.2
 GO_VERSION=1.27.4
-HUGO_VERSION=0.171.0
+HUGO_VERSION=0.172.3
 NODE_VERSION=24.22.3
 
 # Set the build time zone
@@ -55,7 +55,7 @@ main() {
   # Install Hugo
   echo "Installing Hugo ${HUGO_VERSION}..."
   HUGO_TARBALL="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
-  HUGO_SHA256="1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150"
+  HUGO_SHA256="b05a8b1bb32e36b4e87e83b9f3ea26ccb1376c52385b9e9b919ddcf4832ad57f"
   curl -sfL --output-dir "${build_temp_dir}" -O "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${HUGO_TARBALL}"
   echo "${HUGO_SHA256}  ${build_temp_dir}/${HUGO_TARBALL}" | sha256sum -c -
   mkdir -p "${HOME}/.local/hugo"
